@@ -53,8 +53,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
+| [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
+| [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
