@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 ## Sorting
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
+| [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
 ## Dynamic Programming
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0100-same-tree) |
+| [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0207-course-schedule](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0210-course-schedule-ii) |
