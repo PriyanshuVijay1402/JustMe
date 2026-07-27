@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
