@@ -16,17 +16,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
 ## Hash Table
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
+| [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
 ## Stack
 |  |
 | ------- |
