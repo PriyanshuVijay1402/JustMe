@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0001-two-sum) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0001-two-sum) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
