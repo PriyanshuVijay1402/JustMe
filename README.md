@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0001-two-sum) |
 | [0040-combination-sum-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0145-binary-tree-postorder-traversal) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
@@ -167,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
