@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
@@ -209,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
