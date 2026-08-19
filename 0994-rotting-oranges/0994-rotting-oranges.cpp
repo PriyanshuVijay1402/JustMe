@@ -1,45 +1,63 @@
 class Solution {
 public:
     int orangesRotting(vector<vector<int>>& grid) {
-        int m = grid.size(), n = grid[0].size();
-        int fresh = 0, mins = 0;
+
+        int m = grid.size();
+        int n = grid[0].size();
 
         queue<pair<int,int>> q;
+        int fresh = 0;
 
+        // Put ALL initially rotten oranges into queue
         for(int i = 0; i < m; i++) {
             for(int j = 0; j < n; j++) {
-                if(grid[i][j] == 1) fresh++;
-                else if(grid[i][j] == 2) q.push({i,j});
+
+                if(grid[i][j] == 1)
+                    fresh++;
+
+                if(grid[i][j] == 2)
+                    q.push({i,j});
             }
         }
+        if(fresh==0){
+            return 0;
+        }
+        vector<pair<int,int>> dir = {
+            {1,0}, {0,1}, {-1,0}, {0,-1}
+        };
 
-        if(fresh == 0) return 0;
+        int minutes = 0;
 
-        vector<pair<int,int>> dir = {{1,0},{0,1},{-1,0},{0,-1}};
+        while(!q.empty()) {
 
-        while(!q.empty() && fresh > 0) {
-            int sz = q.size();
+            int size = q.size();
 
-            while(sz--) {
-                auto [x,y] = q.front();
+            // Process all oranges at this BFS level
+            while(size--) {
+
+                auto [nx, ny] = q.front();
                 q.pop();
 
-                for(auto [dx,dy] : dir) {
-                    int nx = x + dx;
-                    int ny = y + dy;
+                for(auto [dx, dy] : dir) {
 
-                    if(nx < 0 || ny < 0 || nx >= m || ny >= n || grid[nx][ny] != 1)
+                    int x = nx + dx;
+                    int y = ny + dy;
+
+                    if(x < 0 || x >= m || y < 0 || y >= n || grid[x][y]!=1)
                         continue;
-
-                    grid[nx][ny] = 2;
+                    grid[x][y] = 2;
                     fresh--;
-                    q.push({nx,ny});
+
+                    q.push({x,y});
                 }
             }
 
-            mins++;
+            minutes++;
         }
 
-        return fresh ? -1 : mins;
+        if(fresh > 0)
+            return -1;
+
+        return minutes - 1;
     }
 };
