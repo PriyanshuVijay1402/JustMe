@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
 | [0860-lemonade-change](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0860-lemonade-change) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
+| [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
 | [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
@@ -234,4 +236,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0003-longest-substring-without-repeating-characters) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
