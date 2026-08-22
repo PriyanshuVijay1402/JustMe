@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
+| [0406-queue-reconstruction-by-height](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0406-queue-reconstruction-by-height) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
+| [0406-queue-reconstruction-by-height](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0406-queue-reconstruction-by-height) |
 | [0435-non-overlapping-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
@@ -275,4 +277,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0543-diameter-of-binary-tree) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0406-queue-reconstruction-by-height) |
+## Segment Tree
+|  |
+| ------- |
+| [0406-queue-reconstruction-by-height](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0406-queue-reconstruction-by-height) |
 <!---LeetCode Topics End-->
