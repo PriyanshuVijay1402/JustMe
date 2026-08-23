@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0045-jump-game-ii) |
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0134-gas-station) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
