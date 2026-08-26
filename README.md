@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
+| [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 ## Union-Find
 |  |
 | ------- |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 ## Memoization
 |  |
 | ------- |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Sliding Window
 |  |
