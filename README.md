@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0134-gas-station) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 ## Quicksort
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
