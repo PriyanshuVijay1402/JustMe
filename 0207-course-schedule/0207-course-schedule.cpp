@@ -1,15 +1,20 @@
 class Solution {
 public:
-    bool dfs(int node, vector<vector<int>>& adj, vector<int>& vis, vector<int>& pathVis) {
+
+    bool dfs(int node, vector<int>& vis,
+             vector<int>& pathVis,
+             vector<vector<int>>& adj){
+
         vis[node] = 1;
         pathVis[node] = 1;
 
-        for (int nbr : adj[node]) {
-            if (!vis[nbr]) {
-                if (dfs(nbr, adj, vis, pathVis))
+        for(int nbr : adj[node]){
+
+            if(!vis[nbr]){
+                if(dfs(nbr, vis, pathVis, adj))
                     return true;
-            } 
-            else if (pathVis[nbr]) {
+            }
+            else if(pathVis[nbr]){
                 return true;
             }
         }
@@ -18,17 +23,25 @@ public:
         return false;
     }
 
-    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
+    bool canFinish(int numCourses,
+                   vector<vector<int>>& prerequisites) {
+
         vector<vector<int>> adj(numCourses);
 
-        for (auto &p : prerequisites)
-            adj[p[1]].push_back(p[0]);
+        for(auto &e : prerequisites){
+            adj[e[1]].push_back(e[0]);   // Directed
+        }
 
-        vector<int> vis(numCourses, 0), pathVis(numCourses, 0);
+        vector<int> vis(numCourses,0);
+        vector<int> pathVis(numCourses,0);
 
-        for (int i = 0; i < numCourses; i++) {
-            if (!vis[i] && dfs(i, adj, vis, pathVis))
-                return false;
+        for(int i=0;i<numCourses;i++){
+
+            if(!vis[i]){
+
+                if(dfs(i, vis, pathVis, adj))
+                    return false;
+            }
         }
 
         return true;
