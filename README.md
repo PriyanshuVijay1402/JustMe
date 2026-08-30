@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1631-path-with-minimum-effort) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Breadth-First Search
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0547-number-of-provinces) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Matrix
 |  |
 | ------- |
@@ -244,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1046-last-stone-weight](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1631-path-with-minimum-effort) |
@@ -347,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
