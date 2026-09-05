@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0860-lemonade-change) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
+| [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1631-path-with-minimum-effort) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Backtracking
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
+| [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -366,4 +369,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
