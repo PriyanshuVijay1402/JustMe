@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0010-regular-expression-matching) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
+| [0050-powx-n](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0234-palindrome-linked-list) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
