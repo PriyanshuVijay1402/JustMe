@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0136-single-number) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
+| [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0547-number-of-provinces) |
