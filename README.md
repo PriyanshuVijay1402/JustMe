@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
+| [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0860-lemonade-change) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
+| [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 ## Linked List
 |  |
