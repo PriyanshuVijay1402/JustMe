@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0860-lemonade-change) |
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1331-rank-transform-of-an-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1331-rank-transform-of-an-array) |
 | [3731-find-missing-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/3731-find-missing-elements) |
 ## Sorting
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0930-binary-subarrays-with-sum) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 ## Linked List
 |  |
