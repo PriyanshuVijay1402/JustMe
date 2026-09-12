@@ -1,23 +1,23 @@
 class Solution {
 public:
 
-    int dfs(int i, int j,
-            vector<vector<int>>& dp,
-            vector<vector<int>>& grid){
+    int solve(int i,int j,int m,int n,
+              vector<vector<int>>& grid,
+              vector<vector<int>>& dp){
 
-        if(i < 0 || j < 0)
+        if(i == m-1 && j == n-1)
+            return grid[i][j];
+
+        if(i >= m || j >= n)
             return 1e9;
-
-        if(i == 0 && j == 0)
-            return grid[0][0];
 
         if(dp[i][j] != -1)
             return dp[i][j];
 
-        int up = dfs(i-1, j, dp, grid);
-        int left = dfs(i, j-1, dp, grid);
+        int down = solve(i+1,j,m,n,grid,dp);
+        int right = solve(i,j+1,m,n,grid,dp);
 
-        return dp[i][j] = grid[i][j] + min(up, left);
+        return dp[i][j] = grid[i][j] + min(down,right);
     }
 
     int minPathSum(vector<vector<int>>& grid) {
@@ -25,8 +25,8 @@ public:
         int m = grid.size();
         int n = grid[0].size();
 
-        vector<vector<int>> dp(m, vector<int>(n, -1));
+        vector<vector<int>> dp(m, vector<int>(n,-1));
 
-        return dfs(m-1, n-1, dp, grid);
+        return solve(0,0,m,n,grid,dp);
     }
 };
