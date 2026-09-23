@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
 | [0274-h-index](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
+| [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [0406-queue-reconstruction-by-height](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0406-queue-reconstruction-by-height) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0435-non-overlapping-intervals) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
+| [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
+| [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [1922-count-good-numbers](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1922-count-good-numbers) |
 ## Memoization
 |  |
@@ -476,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -485,4 +489,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
