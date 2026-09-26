@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0234-palindrome-linked-list) |
+| [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0876-middle-of-the-linked-list) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
+| [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0213-house-robber-ii) |
+| [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
