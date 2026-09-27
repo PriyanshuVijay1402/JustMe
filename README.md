@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
+| [0205-isomorphic-strings](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
+| [0205-isomorphic-strings](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
