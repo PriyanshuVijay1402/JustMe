@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
+| [0383-ransom-note](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0763-partition-labels) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0383-ransom-note) |
 ## Quickselect
 |  |
 | ------- |
