@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0128-longest-consecutive-sequence) |
+| [0202-happy-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0234-palindrome-linked-list) |
 | [0392-is-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0455-assign-cookies) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 | [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [1922-count-good-numbers](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1922-count-good-numbers) |
@@ -510,4 +513,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
