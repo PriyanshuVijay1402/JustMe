@@ -15,8 +15,9 @@ public:
         if(root==nullptr){
             return 0;
         }
-        int leftheight=maxDepth(root->left)+1;
-        int rightheight=maxDepth(root->right)+1;
-        return max(leftheight,rightheight);
+        int left=maxDepth(root->left);
+        int right=maxDepth(root->right);
+        
+        return 1+max(left,right);
     }
 };
