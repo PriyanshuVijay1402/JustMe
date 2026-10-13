@@ -1,46 +1,55 @@
 class Solution {
 public:
+    // true  -> cycle found
+    // false -> no cycle
+    bool dfs(int node,
+             vector<int>& visited,
+             vector<int>& pathvis,
+             vector<vector<int>>& adj) {
 
-    bool dfs(int node, vector<int>& vis,
-             vector<int>& pathVis,
-             vector<vector<int>>& adj){
+        visited[node] = 1;
+        pathvis[node] = 1;
 
-        vis[node] = 1;
-        pathVis[node] = 1;
+        for(int nbr : adj[node]) {
 
-        for(int nbr : adj[node]){
+            if(!visited[nbr]) {
 
-            if(!vis[nbr]){
-                if(dfs(nbr, vis, pathVis, adj))
+                if(dfs(nbr, visited, pathvis, adj)) {
                     return true;
+                }
+
             }
-            else if(pathVis[nbr]){
+            else if(pathvis[nbr]) {
                 return true;
             }
         }
 
-        pathVis[node] = 0;
+        // current DFS path se bahar
+        pathvis[node] = 0;
+
         return false;
     }
 
-    bool canFinish(int numCourses,
-                   vector<vector<int>>& prerequisites) {
+    bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
 
-        vector<vector<int>> adj(numCourses);
+        int n = numCourses;
 
-        for(auto &e : prerequisites){
-            adj[e[1]].push_back(e[0]);   // Directed
+        vector<int> visited(n, 0);
+        vector<int> pathvis(n, 0);
+
+        vector<vector<int>> adj(n);
+
+        for(auto &e : prerequisites) {
+            adj[e[1]].push_back(e[0]);
         }
 
-        vector<int> vis(numCourses,0);
-        vector<int> pathVis(numCourses,0);
+        for(int i = 0; i < n; i++) {
 
-        for(int i=0;i<numCourses;i++){
+            if(!visited[i]) {
 
-            if(!vis[i]){
-
-                if(dfs(i, vis, pathVis, adj))
+                if(dfs(i, visited, pathvis, adj)) {
                     return false;
+                }
             }
         }
 
