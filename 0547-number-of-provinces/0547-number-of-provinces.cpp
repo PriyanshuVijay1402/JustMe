@@ -1,15 +1,14 @@
 class Solution {
 public:
-    void dfs(int i, vector<vector<int>>& isConnected, vector<int>& visited) {
+    void dfs(int node, vector<vector<int>>& isConnected, vector<int>& visited) {
 
-        visited[i] = 1;
+        visited[node] = 1;
 
-        for(int j = 0; j < isConnected.size(); j++) {
+        for (int nbr = 0; nbr < isConnected.size(); nbr++) {
 
-            if(isConnected[i][j] == 1 && !visited[j]) {
-                dfs(j, isConnected, visited);
+            if (visited[nbr] == 0 && isConnected[node][nbr] == 1) {
+                dfs(nbr, isConnected, visited);
             }
-
         }
     }
 
@@ -21,13 +20,11 @@ public:
 
         int provinces = 0;
 
-        for(int i = 0; i < n; i++) {
+        for (int i = 0; i < n; i++) {
 
-            if(!visited[i]) {
-
-                provinces++;
-
+            if (!visited[i]) {
                 dfs(i, isConnected, visited);
+                provinces++;
             }
         }
 
