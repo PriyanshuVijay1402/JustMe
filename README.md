@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0144-binary-tree-preorder-traversal) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0205-isomorphic-strings) |
