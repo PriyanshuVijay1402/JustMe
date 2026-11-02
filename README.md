@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0145-binary-tree-postorder-traversal) |
+| [0155-min-stack](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
 ## Tree
@@ -519,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0155-min-stack) |
 | [0380-insert-delete-getrandom-o1](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0380-insert-delete-getrandom-o1) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
