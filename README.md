@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1020-number-of-enclaves) |
@@ -347,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
 ## Matrix
 |  |
 | ------- |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
 ## Math
 |  |
 | ------- |
@@ -586,4 +590,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0785-is-graph-bipartite) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
