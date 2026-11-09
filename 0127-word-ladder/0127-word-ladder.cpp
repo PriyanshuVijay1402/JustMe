@@ -1,22 +1,29 @@
+
 class Solution {
 public:
     int ladderLength(string beginWord, string endWord, vector<string>& wordList) {
 
         unordered_set<string> st(wordList.begin(), wordList.end());
 
-        if (!st.count(endWord))
+        // If destination is not present, transformation is impossible
+        if (st.find(endWord) == st.end()) {
             return 0;
+        }
 
-        queue<pair<string,int>> q;
+        queue<pair<string, int>> q;
+
         q.push({beginWord, 1});
+        st.erase(beginWord);
 
         while (!q.empty()) {
 
-            auto [word, steps] = q.front();
+            string word = q.front().first;
+            int steps = q.front().second;
             q.pop();
 
-            if (word == endWord)
+            if (word == endWord) {
                 return steps;
+            }
 
             for (int i = 0; i < word.size(); i++) {
 
@@ -26,9 +33,11 @@ public:
 
                     word[i] = ch;
 
-                    if (st.count(word)) {
+                    if (st.find(word) != st.end()) {
+
                         q.push({word, steps + 1});
-                        st.erase(word);          // mark visited
+
+                        st.erase(word);
                     }
                 }
 
