@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0057-insert-interval) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
