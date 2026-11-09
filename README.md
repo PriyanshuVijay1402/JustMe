@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0572-subtree-of-another-tree) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0572-subtree-of-another-tree) |
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0004-median-of-two-sorted-arrays) |
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
+| [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1631-path-with-minimum-effort) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
+| [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0231-power-of-two) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2220-minimum-bit-flips-to-convert-number) |
