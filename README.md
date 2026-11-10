@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0733-flood-fill) |
 | [0860-lemonade-change](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0860-lemonade-change) |
+| [0918-maximum-sum-circular-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0994-rotting-oranges) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0918-maximum-sum-circular-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1143-longest-common-subsequence) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/PriyanshuVijay1402/JustMe/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Breadth-First Search
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0347-top-k-frequent-elements) |
+| [0918-maximum-sum-circular-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0918-maximum-sum-circular-subarray) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -638,4 +641,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
