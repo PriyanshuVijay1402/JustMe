@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0027-remove-element) |
+| [0039-combination-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0045-jump-game-ii) |
@@ -434,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0077-combinations) |
