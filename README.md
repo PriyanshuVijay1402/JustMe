@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0200-number-of-islands) |
@@ -431,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
