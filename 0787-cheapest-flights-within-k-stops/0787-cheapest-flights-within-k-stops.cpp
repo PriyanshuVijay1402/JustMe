@@ -1,3 +1,4 @@
+
 class Solution {
 public:
     int findCheapestPrice(int n, vector<vector<int>>& flights,
@@ -5,43 +6,68 @@ public:
 
         vector<vector<pair<int,int>>> adj(n);
 
-        for(auto &e: flights){
-            adj[e[0]].push_back({e[1], e[2]});
+        for(auto flight : flights){
+            int u = flight[0];
+            int v = flight[1];
+            int price = flight[2];
+
+            adj[u].push_back({v, price});
         }
 
-        queue<pair<int,pair<int,int>>> q;
-        // (stops, {node, cost})
+        // {cost, {node, flightsUsed}}
+        priority_queue<
+            pair<int,pair<int,int>>,
+            vector<pair<int,pair<int,int>>>,
+            greater<pair<int,pair<int,int>>>
+        > pq;
 
-        vector<int> dist(n, 1e9);
+        // dist[node][flightsUsed]
+        vector<vector<int>> dist(n, vector<int>(k+2, INT_MAX));
 
-        dist[src]=0;
+        dist[src][0] = 0;
+        pq.push({0, {src, 0}});
 
-        q.push({0,{src,0}});
+        while(!pq.empty()){
 
-        while(!q.empty()){
+            auto it = pq.top();
+            pq.pop();
 
-            auto it=q.front();
-            q.pop();
+            int cost = it.first;
+            int node = it.second.first;
+            int flightsUsed = it.second.second;
 
-            int stops=it.first;
-            int node=it.second.first;
-            int cost=it.second.second;
+            if(cost > dist[node][flightsUsed]){
+                continue;
+            }
 
-            if(stops>k) continue;
+            if(node == dst){
+                return cost;
+            }
 
-            for(auto &[nbr,wt]:adj[node]){
+            if(flightsUsed == k+1){
+                continue;
+            }
 
-                if(cost+wt<dist[nbr]){
+            for(auto edge : adj[node]){
 
-                    dist[nbr]=cost+wt;
+                int adjNode = edge.first;
+                int price = edge.second;
 
-                    q.push({stops+1,{nbr,cost+wt}});
+                int newCost = cost + price;
+                int newFlights = flightsUsed + 1;
+
+                if(newCost < dist[adjNode][newFlights]){
+
+                    dist[adjNode][newFlights] = newCost;
+
+                    pq.push({
+                        newCost,
+                        {adjNode, newFlights}
+                    });
                 }
             }
         }
 
-        if(dist[dst]==1e9) return -1;
-
-        return dist[dst];
+        return -1;
     }
 };
