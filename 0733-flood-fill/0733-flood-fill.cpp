@@ -1,32 +1,23 @@
 class Solution {
 public:
-
-    void dfs(int i,int j,
-             vector<vector<int>>& image,
-             int color,int oldcolor){
-
-        if(i<0 || j<0 ||
-           i>=image.size() || j>=image[0].size() ||
-           image[i][j]!=oldcolor)
+    void dfs(int i,int j,vector<vector<int>>& image,int oldcolor,int color){
+        int n=image.size();
+        int m=image[0].size();
+        if(i<0 || j<0 || i>=n || j>=m || image[i][j]!=oldcolor){
             return;
-
+        }
         image[i][j]=color;
-
-        dfs(i+1,j,image,color,oldcolor);
-        dfs(i-1,j,image,color,oldcolor);
-        dfs(i,j+1,image,color,oldcolor);
-        dfs(i,j-1,image,color,oldcolor);
+        dfs(i+1,j,image,oldcolor,color);
+        dfs(i-1,j,image,oldcolor,color);
+        dfs(i,j+1,image,oldcolor,color);
+        dfs(i,j-1,image,oldcolor,color);
     }
-
-    vector<vector<int>> floodFill(vector<vector<int>>& image,
-                                  int sr,int sc,int color) {
-
-        int oldcolor=image[sr][sc];
-
-        if(oldcolor==color)
+    vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
+        if(image[sr][sc]==color){
             return image;
-
-        dfs(sr,sc,image,color,oldcolor);
+        }
+        int oldcolor=image[sr][sc];
+        dfs(sr,sc,image,oldcolor,color);
 
         return image;
     }
