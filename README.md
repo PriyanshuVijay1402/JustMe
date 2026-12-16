@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0198-house-robber) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0141-linked-list-cycle) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0234-palindrome-linked-list) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/PriyanshuVijay1402/JustMe/tree/master/0222-count-complete-tree-nodes) |
 | [1004-max-consecutive-ones-iii](https://github.com/PriyanshuVijay1402/JustMe/tree/master/1004-max-consecutive-ones-iii) |
