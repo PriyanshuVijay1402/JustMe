@@ -2,25 +2,34 @@ class Solution {
 public:
     vector<string> summaryRanges(vector<int>& nums) {
         vector<string> ans;
-        int left = 0;
 
-        while(left < nums.size()) {
-            int x = left;
+        if (nums.empty()) {
+            return ans;
+        }
 
-            while(left + 1 < nums.size() &&
-                  nums[left + 1] == nums[left] + 1) {
-                left++;
+        int n = nums[0];
+
+        for (int i = 1; i < nums.size(); i++) {
+            if ((long long)nums[i] == (long long)nums[i-1] + 1) {
+                continue;
             }
 
-            if(x == left) {
-                ans.push_back(to_string(nums[x]));
-            }
-            else {
-                ans.push_back(to_string(nums[x]) + "->" + 
-                              to_string(nums[left]));
+            // Current range ends at nums[i-1]
+            if (n == nums[i-1]) {
+                ans.push_back(to_string(n));
+            } else {
+                ans.push_back(to_string(n) + "->" + to_string(nums[i-1]));
             }
 
-            left++;
+            // Start a new range
+            n = nums[i];
+        }
+
+        // Add the last range
+        if (n == nums.back()) {
+            ans.push_back(to_string(n));
+        } else {
+            ans.push_back(to_string(n) + "->" + to_string(nums.back()));
         }
 
         return ans;
