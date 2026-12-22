@@ -2,27 +2,20 @@ class Solution {
 public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {
         sort(intervals.begin(),intervals.end());
+        int start=intervals[0][0];
+        int end=intervals[0][1];
         vector<vector<int>> ans;
-        for (int i = 0; i < intervals.size(); i++) {
-            int start = intervals[i][0];
-            int end = intervals[i][1];
-
-            if (ans.empty()) {
-                ans.push_back({start, end});
-                continue;
+        for(int i=1;i<intervals.size();i++){
+            if(end>=intervals[i][0]){
+                end=max(end,intervals[i][1]);
             }
-
-            int last = ans.size() - 1;
-
-            if (start <= ans[last][1]) {
-                // Overlap: extend the last interval
-                ans[last][1] = max(ans[last][1], end);
-            } else {
-                // No overlap: start a new interval
-                ans.push_back({start, end});
+            else{
+                ans.push_back({start,end});
+                start=intervals[i][0];
+                end=intervals[i][1];
             }
         }
-
+        ans.push_back({start,end});
         return ans;
     }
 };
