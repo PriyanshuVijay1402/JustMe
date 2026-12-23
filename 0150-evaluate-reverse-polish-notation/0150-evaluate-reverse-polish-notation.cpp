@@ -1,45 +1,47 @@
-#include <iostream>
 #include <string>
 class Solution {
 public:
     int evalRPN(vector<string>& tokens) {
         stack<int> st;
         for(int i=0;i<tokens.size();i++){
-            if (tokens[i] == "+" || tokens[i] == "-" ||
-    tokens[i] == "*" || tokens[i] == "/") {
             if(tokens[i]=="+"){
-                int x=st.top();st.pop();
-                int y=st.top();st.pop();
-                int z=y+x;
-                st.push(z);
+                int a =st.top();
+                st.pop();
+                int b=st.top();
+                st.pop();
+                int c=a+b;
+                st.push(c);
             }
-            if( tokens[i]=="-"){
-                int x=st.top();st.pop();
-                int y=st.top();st.pop();
-                int z=y-x;
-                st.push(z);
+            else if(tokens[i]=="-"){
+                int a =st.top();
+                st.pop();
+                int b=st.top();
+                st.pop();
+                int c=b-a;
+                st.push(c);
             }
-            if( tokens[i]=="*" ){
-                int x=st.top();st.pop();
-                int y=st.top();st.pop();
-                int z=y*x;
-                st.push(z);
+            else if(tokens[i]=="*"){
+                int a =st.top();
+                st.pop();
+                int b=st.top();
+                st.pop();
+                int c=a*b;
+                st.push(c);
             }
-            if( tokens[i]=="/"){
-                int x=st.top();st.pop();
-                int y=st.top();st.pop();
-                int z=y/x;
-                st.push(z);
+            else if(tokens[i]=="/"){
+                int a =st.top();
+                st.pop();
+                int b=st.top();
+                st.pop();
+                int c=b/a;
+                st.push(c);
             }
-    }
-    else{
-            int a = stoi(tokens[i]);
-            st.push(a);
-    }
+            else{
+                
+                st.push(stoi(tokens[i]));
+            }
         }
-        if(st.size()==1){
-            return st.top();
-        }
-        return -1;
+        
+        return st.top();
     }
 };
