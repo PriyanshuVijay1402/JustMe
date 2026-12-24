@@ -11,18 +11,20 @@
 class Solution {
 public:
     ListNode* reverseBetween(ListNode* head, int left, int right) {
-        vector<int> res;
-        while(head!=nullptr){
-            res.push_back(head->val);
-            head=head->next;
+        vector<int> nums;
+        ListNode* temp=head;
+        while(temp!=nullptr){
+            nums.push_back(temp->val);
+            temp=temp->next;
         }
-        reverse(res.begin()+left-1,res.begin()+right);
-        ListNode* dm=new ListNode();
-        ListNode* dum=dm;
-        for(int i=0;i<res.size();i++){
-            dum->next= new ListNode(res[i]);
-            dum=dum->next;
+        reverse(nums.begin()+left-1,nums.end()-(nums.size()-right));
+        ListNode* dummy=head;
+        int k=0;
+        while(dummy!=nullptr){
+            dummy->val=nums[k];
+            dummy=dummy->next;
+            k++;
         }
-        return dm->next;
+        return head;
     }
 };
