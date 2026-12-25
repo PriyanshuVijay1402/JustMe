@@ -1,35 +1,38 @@
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
 class Solution {
 public:
+    void dfs(TreeNode* root, vector<TreeNode*>& preorder) {
+        if(root == nullptr) return;
+
+        preorder.push_back(root);
+        dfs(root->left, preorder);
+        dfs(root->right, preorder);
+    }
+
     void flatten(TreeNode* root) {
+        vector<TreeNode*> preorder;
 
-        if(!root) return;
+        dfs(root, preorder);
+        if(preorder.empty()) return;
 
-        stack<TreeNode*> st;
-        st.push(root);
-
-        vector<TreeNode*> ans;
-
-        while(!st.empty()) {
-
-            TreeNode* curr = st.top();
-            st.pop();
-
-            ans.push_back(curr);
-
-            if(curr->right)
-                st.push(curr->right);
-
-            if(curr->left)
-                st.push(curr->left);
+        for(int i = 0; i < preorder.size()-1; i++) {
+            preorder[i]->left = nullptr;
+            preorder[i]->right = preorder[i+1];
         }
 
-        for(int i = 0; i < ans.size() - 1; i++) {
-
-            ans[i]->left = nullptr;
-            ans[i]->right = ans[i + 1];
+        if(!preorder.empty()) {
+            preorder.back()->left = nullptr;
+            preorder.back()->right = nullptr;
         }
-
-        ans.back()->left = nullptr;
-        ans.back()->right = nullptr;
     }
 };
