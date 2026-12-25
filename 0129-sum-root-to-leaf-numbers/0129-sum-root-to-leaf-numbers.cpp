@@ -11,29 +11,22 @@
  */
 class Solution {
 public:
-    vector<int> nums;
-    int sum=0;
-    void getnums(TreeNode* root,int sum){
-        if(root==nullptr){
-            return;
-        }
-        if(root->left==nullptr && root->right==nullptr){
-        sum = sum*10 + root->val;
-        nums.push_back(sum);
-        return;
-        }
-        sum=sum*10+root->val;
+    int nolayega(TreeNode* root, int number) {
+        if(root == nullptr) return 0;
 
-        getnums(root->left,sum);
-        getnums(root->right,sum);
-    }
-    int sumNumbers(TreeNode* root) {
-        
-        getnums(root,0);
-        int finale=0;
-        for(int i=0;i<nums.size();i++){
-            finale+=nums[i];
+        number = number * 10 + root->val;
+
+        if(root->left == nullptr && root->right == nullptr) {
+            return number;
         }
-        return finale;
+
+        int left = nolayega(root->left, number);
+        int right = nolayega(root->right, number);
+
+        return left + right;
+    }
+
+    int sumNumbers(TreeNode* root) {
+        return nolayega(root, 0);
     }
 };
